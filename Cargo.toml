@@ -1,0 +1,12 @@
+[package]
+name = "pylinkify"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "pylinkify"
+crate-type = ["cdylib"]
+
+[dependencies]
+linkify = "0.10.0"
+pyo3 = "0.28.2"
