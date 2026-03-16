@@ -1,18 +1,26 @@
 [project]
 name = "pylinkify"
-description = "Add your description here"
+description = "Simple linkify wrapper for extracting urls from text"
 readme = "README.md"
+license = "LICENSE"
 requires-python = ">=3.11"
 dependencies = []
 classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
     "Programming Language :: Rust",
     "Programming Language :: Python :: Implementation :: CPython",
     "Programming Language :: Python :: Implementation :: PyPy",
 ]
 dynamic = ["version"]
+authors = [
+    { name = "RuslanUC", email = "dev_ruslan_uc@protonmail.com" },
+]
 
 [dependency-groups]
 dev = [
+    "cibuildwheel>=3.4.0",
     "maturin>=1.12.6",
 ]
 
